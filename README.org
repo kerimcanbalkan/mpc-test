@@ -7,5 +7,5 @@ so that different variants could have their own prices and stock information. Si
 directly from it also managing loading and error states.
 
 ** Screenshots
-[[/screenshots/big.png][Desktop Screenshot]]
-[[/screenshots/mobile.png][Mobile Screenshot]]
+[[/public/screenshots/big.png][Desktop Screenshot]]
+[[/public/screenshots/mobile.png][Mobile Screenshot]]
