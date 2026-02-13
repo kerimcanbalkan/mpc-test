@@ -1,0 +1,11 @@
+* MPC Full Stack Developer Intern Position Assessment
+
+Making Prisma work on Nixos was a challenge but I managed to do it eventually. I am not a good designer but I think I managed to create simple relatively good looking Product Card Design.
+I did not wanted to use any component libraries so I created all components from scratch. Since tailwind uses mobile first design and provides utility classes for responsiveness.
+It was a simple job to create responsive components. On the backend I created Product model including product variants. Fields like stock and price are kept inside Variant object
+so that different variants could have their own prices and stock information. Since I only needed to get all product data from database I kept page.tsx server component and fetch data
+directly from it also managing loading and error states.
+
+** Screenshots
+[[/screenshots/big.png][Desktop Screenshot]]
+[[/screenshots/mobile.png][Mobile Screenshot]]
