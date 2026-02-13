@@ -12,7 +12,7 @@ export default function DropdownMenu({ options, setOption }: Props) {
   const disabled = options.length <= 1;
 
   return (
-    <div className="relative inline-flex ">
+    <div className="relative inline-flex">
       <svg
         className="w-2 h-2 absolute top-0 right-0 m-4 pointer-events-none"
         xmlns="http://www.w3.org/2000/svg"
@@ -26,7 +26,7 @@ export default function DropdownMenu({ options, setOption }: Props) {
       </svg>
 
       <select
-        className="border border-gray-300 rounded-lg text-gray-600 h-8 pl-5 pr-8 bg-white hover:border-blue focus:outline-none appearance-none"
+        className="border border-foreground rounded-lg text-foreground h-8 pl-5 pr-8 hover:border-blue focus:outline-none appearance-none"
         disabled={disabled}
         onChange={(e) => {
           const selected = options[Number(e.target.value)]
@@ -34,7 +34,7 @@ export default function DropdownMenu({ options, setOption }: Props) {
         }}
       >
         {options.map((op, idx) => (
-          <option key={idx} value={idx}>
+          <option className="text-foreground bg-background" key={idx} value={idx}>
             {op.label}
           </option>
         ))}
